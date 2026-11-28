@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoàng Anh — Portfolio</title>
+  <meta name="description" content="Portfolio cá nhân của Hoàng Anh — Giới thiệu, kỹ năng, dự án nổi bật và thông tin liên hệ." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">Hoàng Anh<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#projects">Dự án</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện">
+          <span class="theme-icon">☀️</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Mở menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content">
+        <span class="badge">Sẵn sàng hợp tác</span>
+        <h1>Xin chào, mình là <span class="highlight">Hoàng Anh</span></h1>
+        <p class="subtitle">
+          Developer &amp; Automation Builder. Mình xây dựng các hệ thống tự động hóa, công cụ web hiện đại và giải pháp tối ưu quy trình làm việc.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Xem dự án</a>
+          <a href="#contact" class="btn btn-secondary">Liên hệ ngay</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Skills -->
+    <section id="about" class="section container">
+      <h2 class="section-title">Giới thiệu &amp; Kỹ năng</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Mình tập trung vào việc biến những quy trình thủ công phức tạp thành các công cụ đơn giản, nhanh chóng và đáng tin cậy.
+          </p>
+          <p>
+            Luôn ưu tiên trải nghiệm người dùng gọn gàng, hiệu năng cao và mã nguồn dễ bảo trì.
+          </p>
+        </div>
+        <div class="skills-list">
+          <span class="skill-tag">HTML / CSS / JS</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Automation / Bot</span>
+          <span class="skill-tag">Playwright</span>
+          <span class="skill-tag">Google Sheets API</span>
+          <span class="skill-tag">UI / UX Tối giản</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Dự án nổi bật</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-meta">Automation • Python / Node.js</div>
+          <h3>Hệ thống xử lý đơn hàng tự động</h3>
+          <p>
+            Bot Telegram nhận ảnh đơn hàng, bóc tách thông tin bằng AI, tự động tạo đơn vận chuyển và đồng bộ trạng thái lên Google Sheets.
+          </p>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener">Chi tiết →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">Web App • HTML / CSS / JS</div>
+          <h3>Công cụ quản lý &amp; in ấn</h3>
+          <p>
+            Ứng dụng web nội bộ hỗ trợ xử lý tài liệu PDF hàng loạt, tối ưu tốc độ thao tác và giảm thiểu sai sót thủ công.
+          </p>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener">Xem demo →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">Portfolio • Minimalist</div>
+          <h3>Trang giới thiệu cá nhân</h3>
+          <p>
+            Thiết kế tối giản, tốc độ tải tức thì, hỗ trợ Dark/Light mode và tương thích tốt trên mọi thiết bị.
+          </p>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener">Mã nguồn →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <h2>Kết nối với mình</h2>
+        <p>Bạn có ý tưởng dự án hoặc muốn trao đổi thêm? Hãy nhắn cho mình qua các kênh bên dưới.</p>
+        <div class="social-links">
+          <a href="mailto:email@example.com" class="btn btn-primary">Email</a>
+          <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+          <a href="https://t.me/" target="_blank" rel="noopener" class="btn btn-secondary">Telegram</a>
+          <a href="https://facebook.com/" target="_blank" rel="noopener" class="btn btn-secondary">Facebook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> Hoàng Anh. Thiết kế tối giản &amp; hiện đại.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
